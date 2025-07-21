@@ -31,14 +31,6 @@ ServerEvents.recipes(event => {
 })
 ```
 
-## Fluid Generator
-output (FluidStack)
-```js
-ServerEvents.recipes(event => {
-    event.recipes.opolisutilities.fluid_generator("10x minecraft:lava")
-})
-```
-
 ## Drying Table
 output (ItemStack), input (SizedIngredient), duration (int)
 ```js
