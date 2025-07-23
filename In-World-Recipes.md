@@ -18,6 +18,7 @@ ServerEvents.recipes(event => {
     true, 
     false, 
     true      
+})
 ```
 
 ## Additional Options
@@ -27,4 +28,5 @@ ServerEvents.recipes(event => {
     ["3x contained:light_gray_asteroid_dust"],
     ["contained:light_gray_asteroid_dust", 0.25]
 ]) // Results are a list of items stacks with an optional chance value using ChanceResult, this happens after a success recipe
+})
 
