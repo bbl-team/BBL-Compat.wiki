@@ -9,6 +9,7 @@ ServerEvents.recipes(event => {
             ["mysticalagriculture:earth_seeds", 0.15],
             ["mysticalagriculture:fertilized_essence", 0.1]
         ])
+})
 ```
 
 ## Additional Options All Options for Cloche Recipe
@@ -22,6 +23,7 @@ ingredient (Ingredient), dimension (String)
 ```js
 ServerEvents.recipes(event => {
         event.recipes.cloche.dimensional_upgrade("minecraft:emerald", "minecraft:the_end")
+})
 ```
 
 ## Speed Upgrade
@@ -30,6 +32,6 @@ ingredient (Ingredient), type (String Either "fixed" or "percentage"), modifier 
 ServerEvents.recipes(event => {
     event.recipes.cloche.speed_upgrade("minecraft:diamond_block", "fixed", 100) //reduces time by 100 ticks
     event.recipes.cloche.speed_upgrade("minecraft:emerald_block", "percentage", 10) //reduces time by 10%
-
+})
 ```
 
