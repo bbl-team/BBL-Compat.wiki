@@ -19,12 +19,14 @@ ServerEvents.recipes(event => {
 
 ## Dimensional Upgrade
 ingredient (Ingredient), dimension (String)
+```js
 ServerEvents.recipes(event => {
         event.recipes.cloche.dimensional_upgrade("minecraft:emerald", "minecraft:the_end")
 ```
 
 ## Speed Upgrade
 ingredient (Ingredient), type (String Either "fixed" or "percentage"), modifier (int). If fixed modifier is amout removed from all recipes, if percentage then modifier is a percentage amount eg 20 for 20% reduction
+```jd
 ServerEvents.recipes(event => {
     event.recipes.cloche.speed_upgrade("minecraft:diamond_block", "fixed", 100) //reduces time by 100 ticks
     event.recipes.cloche.speed_upgrade("minecraft:emerald_block", "percentage", 10) //reduces time by 10%
