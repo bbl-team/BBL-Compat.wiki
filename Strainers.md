@@ -10,7 +10,7 @@ ServerEvents.recipes(event => {
 input (Ingredient), damageChance (double)
 ```js
 ServerEvents.recipes(event => {
-        event.recipes.strainers.strainer('minecraft:diamond_block', 0.4)
+        event.recipes.strainers.mesh_upgrade('minecraft:diamond_block', 0.4)
 })
 ```
 
@@ -18,6 +18,6 @@ ServerEvents.recipes(event => {
 input (Ingredient), outputChance (double)
 ```js
 ServerEvents.recipes(event => {
-        event.recipes.strainers.strainer('minecraft:diamond_block', 0.4)
+        event.recipes.strainers.output_upgrade('minecraft:diamond_block', 0.4)
 })
 ```
